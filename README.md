@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=0F766E&center=true&vCenter=true&width=640&lines=IT+Support+%40+Vallianz;Full-Stack+Developer+%E2%80%94+C%23+%2F+.NET+%2B+SQL+Server;Mobile+apps+with+Flutter+and+Kotlin;Networking%2C+CCTV+%26+automation" alt="Typing intro: IT Support at Vallianz, Full-Stack Developer, Flutter and Kotlin, networking, CCTV and automation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=0F766E&center=true&vCenter=true&width=640&lines=Full-Stack+Developer+%E2%80%94+C%23+%2F+.NET+%2B+SQL+Server;Mobile+apps+with+Flutter+and+Kotlin;Web+apps+with+React+and+Python;Networking%2C+CCTV+%26+automation" alt="Typing intro: Full-Stack Developer, Flutter and Kotlin, React and Python, networking, CCTV and automation" />
   </a>
 </p>
 
@@ -21,7 +21,6 @@
 
 I'm **Januar Rio Grace Sitorus**, a full-stack developer from **Batam, Indonesia** with an Associate Degree in Informatics Engineering from **Politeknik Negeri Batam** (GPA 3.86/4.00).
 
-- 🛠️ Currently working in **IT Support** at **Vallianz** — helpdesk and hardware support, networking (fiber/LAN), CCTV, plus web features, Telegram bot automation and email notifications.
 - 🏭 Built full-stack web apps for the digital & analytics team at **PT Schneider Electric Manufacturing Batam** (C#, SQL Server).
 - 📱 Build mobile apps with **Flutter** and **Kotlin (Jetpack Compose)**, and web apps with **ASP.NET Core**, **React** and **Python**.
 - 🧭 Led a 3-team project (web, mobile, AI) as **Project Manager** for **IndoVenture**.
@@ -33,7 +32,6 @@ I'm **Januar Rio Grace Sitorus**, a full-stack developer from **Batam, Indonesia
 
 | When | Role | Where |
 |---|---|---|
-| Aug 2026 – now | IT Support | **Vallianz** (PT USP), Batam |
 | Oct 2024 – Jun 2025 | Digital & Analytics Intern — full-stack web apps (C#, SQL Server) | **PT Schneider Electric Manufacturing Batam** |
 | Apr – Jun 2024 | Project Manager — IndoVenture (web, mobile, AI teams) | Independent Study |
 | Aug – Dec 2023 | Project Manager — Guide ME tour guide app (Flutter, PHP, MySQL) | Project-Based Learning, Polibatam |
@@ -94,15 +92,15 @@ I'm **Januar Rio Grace Sitorus**, a full-stack developer from **Batam, Indonesia
 
 </details>
 
-<sub>The 3D calendar and the snake are regenerated every day by a GitHub Actions workflow in this repo.</sub>
+<sub>The 3D calendar and the Breakout game are regenerated every day by a GitHub Actions workflow in this repo.</sub>
 
-## 🐍 Contribution snake
+## 🧱 Contribution Breakout
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jiiooo/Jiiooo/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jiiooo/Jiiooo/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/Jiiooo/Jiiooo/output/github-snake.svg" alt="Snake eating my GitHub contribution graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jiiooo/Jiiooo/output/breakout-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jiiooo/Jiiooo/output/breakout-light.svg" />
+    <img src="https://raw.githubusercontent.com/Jiiooo/Jiiooo/output/breakout-light.svg" alt="Breakout game playing through my GitHub contribution graph" />
   </picture>
 </p>
 

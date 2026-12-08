@@ -1,7 +1,7 @@
 name: Generate profile images
 
-# Builds the contribution snake and the stats cards every day and publishes them
-# to the `output` branch, which the profile README links to.
+# Builds the contribution Breakout game and the 3D calendar every day and
+# publishes them to the `output` branch, which the profile README links to.
 on:
   schedule:
     - cron: "0 0 * * *" # every day at 00:00 UTC
@@ -17,13 +17,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - name: Contribution snake
-        uses: Platane/snk/svg-only@v3
+      - name: Contribution Breakout game
+        uses: cyprieng/github-breakout@v1
         with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+          github_username: ${{ github.repository_owner }}
+          output_path: ./breakout/
 
       - name: 3D contribution calendar
         uses: lowlighter/metrics@latest
@@ -39,6 +37,8 @@ jobs:
       - name: Collect images
         run: |
           mkdir -p dist
+          cp breakout/light.svg dist/breakout-light.svg
+          cp breakout/dark.svg dist/breakout-dark.svg
           sudo cp /metrics_renders/metrics.isocalendar.svg dist/
           sudo chown -R "$(id -u):$(id -g)" dist
           ls -la dist
