@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:1e40af&height=190&section=header&text=Januar%20Rio&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20%26%20Mobile%20Developer%20%C2%B7%20Batam%2C%20Indonesia&descAlignY=58&descSize=18&animation=fadeIn" alt="Januar Rio, Full-Stack and Mobile Developer from Batam, Indonesia" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:1e40af&height=190&section=header&text=Januar%20Rio&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20and%20Mobile%20Developer%20-%20Batam%2C%20Indonesia&descAlignY=58&descSize=18&animation=fadeIn" alt="Januar Rio, Full-Stack and Mobile Developer from Batam, Indonesia" width="100%" />
 </p>
 
 <p align="center">
@@ -83,9 +83,6 @@ I'm **Januar Rio Grace Sitorus**, a full-stack developer from **Batam, Indonesia
   <img src="https://streak-stats.demolab.com?user=Jiiooo&theme=transparent&ring=0f766e&fire=1e40af&currStreakLabel=0f766e&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Jiiooo/Jiiooo/output/metrics.overview.svg" alt="GitHub overview: activity, repositories and most used languages" />
-</p>
 
 <details>
 <summary><b>🧊 3D contribution calendar</b> (click to expand)</summary>
@@ -97,7 +94,7 @@ I'm **Januar Rio Grace Sitorus**, a full-stack developer from **Batam, Indonesia
 
 </details>
 
-<sub>Stats and the snake are regenerated every day by a GitHub Actions workflow in this repo.</sub>
+<sub>The 3D calendar and the snake are regenerated every day by a GitHub Actions workflow in this repo.</sub>
 
 ## 🐍 Contribution snake
 
