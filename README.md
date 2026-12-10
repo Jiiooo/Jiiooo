@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://januar-rio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-januar--rio.vercel.app-0f766e?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio website" /></a>
   <a href="https://www.linkedin.com/in/januar-rio-grace-sitorus/"><img src="https://img.shields.io/badge/LinkedIn-Januar%20Rio%20Grace%20Sitorus-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:riositorus27@gmail.com"><img src="https://img.shields.io/badge/Email-riositorus27%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=Jiiooo&label=Profile%20views&color=0f766e&style=for-the-badge" alt="Profile views" />
