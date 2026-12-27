@@ -120,7 +120,7 @@ I'm **Januar Rio Grace Sitorus**, a full-stack developer from **Batam, Indonesia
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Jiiooo&theme=transparent&ring=0f766e&fire=1e40af&currStreakLabel=0f766e&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=Jiiooo&theme=transparent&ring=0d9488&fire=3b82f6&currStreakLabel=0d9488&currStreakNum=0d9488&sideNums=3b82f6&sideLabels=3b82f6&dates=808a99&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
 <details>
