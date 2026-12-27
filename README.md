@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=0F766E&center=true&vCenter=true&width=640&lines=Full-Stack+Developer+%E2%80%94+C%23+%2F+.NET+%2B+SQL+Server;Mobile+apps+with+Flutter+and+Kotlin;Web+apps+with+React+and+Python;Networking%2C+CCTV+%26+automation" alt="Typing intro: Full-Stack Developer, Flutter and Kotlin, React and Python, networking, CCTV and automation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=0F766E&center=true&vCenter=true&width=640&lines=Full-Stack+Developer+%E2%80%94+C%23+%2F+.NET+%2B+SQL+Server;Mobile+apps+with+Flutter+and+Kotlin;Web+apps+with+React+and+Python;Windows+apps+with+WPF+and+.NET+8;Networking%2C+CCTV+%26+automation" alt="Typing intro: Full-Stack Developer, Flutter and Kotlin, React and Python, WPF and .NET 8, networking, CCTV and automation" />
   </a>
 </p>
 
@@ -23,8 +23,9 @@
 I'm **Januar Rio Grace Sitorus**, a full-stack developer from **Batam, Indonesia** with an Associate Degree in Informatics Engineering from **Politeknik Negeri Batam** (GPA 3.86/4.00).
 
 - 🏭 Built full-stack web apps for the digital & analytics team at **PT Schneider Electric Manufacturing Batam** (C#, SQL Server).
-- 📱 Build mobile apps with **Flutter** and **Kotlin (Jetpack Compose)**, and web apps with **ASP.NET Core**, **React** and **Python**.
+- 📱 Build mobile apps with **Flutter** and **Kotlin (Jetpack Compose)**, web apps with **ASP.NET Core**, **React** and **Python**, and Windows apps with **WPF**.
 - 🧭 Led a 3-team project (web, mobile, AI) as **Project Manager** for **IndoVenture**.
+- 🆕 Latest releases: **[Tally](https://github.com/Jiiooo/tally)**, an expense tracker that reads bank emails on the phone, and **[CacheSweep](https://github.com/Jiiooo/CacheSweep)**, a cache cleaner for Windows.
 - 🌱 Interested in clean UX, offline-first apps and practical automation.
 
 <details>
@@ -57,6 +58,7 @@ I'm **Januar Rio Grace Sitorus**, a full-stack developer from **Batam, Indonesia
 <p align="center">
   <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
   <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
+  <img src="https://img.shields.io/badge/WPF-5C2D91?style=flat-square&logo=dotnet&logoColor=white" alt="WPF" />
   <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
   <img src="https://img.shields.io/badge/Telegram%20Bot-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot" />
@@ -65,23 +67,61 @@ I'm **Januar Rio Grace Sitorus**, a full-stack developer from **Batam, Indonesia
 
 ## 🚀 Featured projects
 
-| Project | What it is | Stack | Links |
-|---|---|---|---|
-| 🎟️ **[Antrean Photobooth](https://github.com/Jiiooo/Antrean_Photobooth)** | Queue system for a photo booth event: guest tickets, operator panel, WhatsApp calls | ASP.NET Core 8 · SQL Server | [![Live demo](https://img.shields.io/badge/demo-live-16a34a?style=flat-square&logo=vercel)](https://antrean-photobooth.vercel.app) |
-| 🗺️ **[IndoVenture Web](https://github.com/Jiiooo/indoventure-web)** | Discover and plan trips to destinations across Indonesia | React · Vite · Tailwind | [![Live demo](https://img.shields.io/badge/demo-live-16a34a?style=flat-square&logo=vercel)](https://indoventure-web.vercel.app) |
-| 📈 **[Forge](https://github.com/Jiiooo/forge)** | Personal trading app: charts, drawing tools, replay, alerts, MT5 trading | React · TypeScript · FastAPI · Tauri | [Repo](https://github.com/Jiiooo/forge) |
-| 💨 **[Pod Tracker](https://github.com/Jiiooo/pod-tracker)** | Log and compare pod setups, offline-first with cloud sync and cost stats | Flutter · Hive · Supabase | [Repo](https://github.com/Jiiooo/pod-tracker) |
-| 🧭 **[IndoVenture Android](https://github.com/Jiiooo/Indoventure)** | Tourist destination app for Indonesia | Kotlin · Jetpack Compose | [Repo](https://github.com/Jiiooo/Indoventure) |
-| 📍 **[Guide ME](https://github.com/Jiiooo/pbl_if14)** | Tour guide app for Batam destinations with Google Maps (team PBL) | Flutter · Dart | [Repo](https://github.com/Jiiooo/pbl_if14) |
-| 🔐 **[Password Generator](https://github.com/Jiiooo/Password-Generator)** | Bilingual strong-password generator with strength meter | Python · Streamlit | [Repo](https://github.com/Jiiooo/Password-Generator) |
-| 💙 **[DAP — Dompet Amal Polibatam](https://github.com/Jiiooo/DAP)** | Charity wallet system for Polibatam staff: design, schema and front end | HTML · CSS · JS · Figma | [Repo](https://github.com/Jiiooo/DAP) |
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>🧾 Tally</h3>
+      <a href="https://github.com/Jiiooo/tally"><img src="https://raw.githubusercontent.com/Jiiooo/tally/main/docs/demo.gif" alt="Tally demo: monthly summary, bank cards, bills and trends" height="380" /></a>
+      <p>Android expense tracker that logs spending from bank emails, parsed on the phone. Budgets, recurring bills, trends and receipt scanning.</p>
+      <p><code>Flutter</code> <code>Kotlin</code> <code>Supabase</code> <code>ML Kit</code></p>
+      <p><a href="https://jiiooo.github.io/tally-site/en/"><img src="https://img.shields.io/badge/website-16a34a?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a> <a href="https://github.com/Jiiooo/tally"><img src="https://img.shields.io/badge/code-181717?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a></p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>🧹 CacheSweep</h3>
+      <a href="https://github.com/Jiiooo/CacheSweep"><img src="https://raw.githubusercontent.com/Jiiooo/CacheSweep/main/docs/screenshots/demo.gif" alt="CacheSweep demo: scanning caches, old projects, largest folders and the report" height="380" /></a>
+      <p>Windows app that finds and cleans caches, including developer caches, and explains each item first. Optional offline AI for unknown folders.</p>
+      <p><code>C#</code> <code>.NET 8</code> <code>WPF</code> <code>llama.cpp</code></p>
+      <p><a href="https://github.com/Jiiooo/CacheSweep/releases/latest"><img src="https://img.shields.io/badge/download-16a34a?style=flat-square&logo=github&logoColor=white" alt="Download" /></a> <a href="https://github.com/Jiiooo/CacheSweep"><img src="https://img.shields.io/badge/code-181717?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>🎟️ Antrean Photobooth</h3>
+      <a href="https://antrean-photobooth.vercel.app"><img src="https://januar-rio.vercel.app/projects/antrean-photobooth/operator-640.webp" alt="Antrean Photobooth operator panel" width="100%" /></a>
+      <p>Queue system for a photo booth event: guest tickets, operator panel, WhatsApp calls.</p>
+      <p><code>ASP.NET Core 8</code> <code>SQL Server</code></p>
+      <p><a href="https://antrean-photobooth.vercel.app"><img src="https://img.shields.io/badge/demo-live-16a34a?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a> <a href="https://github.com/Jiiooo/Antrean_Photobooth"><img src="https://img.shields.io/badge/code-181717?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a></p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>🗺️ IndoVenture Web</h3>
+      <a href="https://indoventure-web.vercel.app"><img src="https://januar-rio.vercel.app/projects/indoventure-web/home-640.webp" alt="IndoVenture home page" width="100%" /></a>
+      <p>Discover and plan trips to destinations across Indonesia.</p>
+      <p><code>React</code> <code>Vite</code> <code>Tailwind CSS</code></p>
+      <p><a href="https://indoventure-web.vercel.app"><img src="https://img.shields.io/badge/demo-live-16a34a?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a> <a href="https://github.com/Jiiooo/indoventure-web"><img src="https://img.shields.io/badge/code-181717?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a></p>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>📂 More projects</b> (click to expand)</summary>
+<br />
+
+| Project | What it is | Stack |
+|---|---|---|
+| 📈 **[Forge](https://github.com/Jiiooo/forge)** | Personal trading app: charts, drawing tools, replay, alerts, MT5 trading | React · TypeScript · FastAPI · Tauri |
+| 💨 **[Pod Tracker](https://github.com/Jiiooo/pod-tracker)** | Log and compare pod setups, offline-first with cloud sync and cost stats | Flutter · Hive · Supabase |
+| 🧭 **[IndoVenture Android](https://github.com/Jiiooo/Indoventure)** | Tourist destination app for Indonesia | Kotlin · Jetpack Compose |
+| 📍 **[Guide ME](https://github.com/Jiiooo/pbl_if14)** | Tour guide app for Batam destinations with Google Maps (team PBL) | Flutter · Dart |
+| 🔐 **[Password Generator](https://github.com/Jiiooo/Password-Generator)** | Bilingual strong-password generator with strength meter | Python · Streamlit |
+| 💙 **[DAP — Dompet Amal Polibatam](https://github.com/Jiiooo/DAP)** | Charity wallet system for Polibatam staff: design, schema and front end | HTML · CSS · JS · Figma |
+
+</details>
 
 ## 📊 GitHub stats
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Jiiooo&theme=transparent&ring=0f766e&fire=1e40af&currStreakLabel=0f766e&hide_border=true" alt="GitHub contribution streak" />
 </p>
-
 
 <details>
 <summary><b>🧊 3D contribution calendar</b> (click to expand)</summary>
