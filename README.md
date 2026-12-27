@@ -100,6 +100,22 @@ I'm **Januar Rio Grace Sitorus**, a full-stack developer from **Batam, Indonesia
       <p><a href="https://indoventure-web.vercel.app"><img src="https://img.shields.io/badge/demo-live-16a34a?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a> <a href="https://github.com/Jiiooo/indoventure-web"><img src="https://img.shields.io/badge/code-181717?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>💨 Pod Tracker</h3>
+      <a href="https://github.com/Jiiooo/pod-tracker"><img src="https://raw.githubusercontent.com/Jiiooo/pod-tracker/main/docs/demo.gif" alt="Pod Tracker demo: interactive splash, tracker, statistics and the pod menu" height="380" /></a>
+      <p>Log and compare pod setups, offline-first with cloud sync and cost stats. In English and Indonesian, with a menu of pods that fill with liquid.</p>
+      <p><code>Flutter</code> <code>Hive</code> <code>Supabase</code></p>
+      <p><a href="https://github.com/Jiiooo/pod-tracker"><img src="https://img.shields.io/badge/code-181717?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a></p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>📈 Forge</h3>
+      <a href="https://github.com/Jiiooo/forge"><img src="https://januar-rio.vercel.app/projects/forge/chart-640.webp" alt="Forge candlestick chart with indicators and drawings, using demo data" width="100%" /></a>
+      <p>Personal trading app: charts, drawing tools, replay, alerts and MetaTrader 5 trading, tested with demo accounts.</p>
+      <p><code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>Tauri</code></p>
+      <p><a href="https://github.com/Jiiooo/forge"><img src="https://img.shields.io/badge/code-181717?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a></p>
+    </td>
+  </tr>
 </table>
 
 <details>
@@ -108,8 +124,6 @@ I'm **Januar Rio Grace Sitorus**, a full-stack developer from **Batam, Indonesia
 
 | Project | What it is | Stack |
 |---|---|---|
-| 📈 **[Forge](https://github.com/Jiiooo/forge)** | Personal trading app: charts, drawing tools, replay, alerts, MT5 trading | React · TypeScript · FastAPI · Tauri |
-| 💨 **[Pod Tracker](https://github.com/Jiiooo/pod-tracker)** | Log and compare pod setups, offline-first with cloud sync and cost stats | Flutter · Hive · Supabase |
 | 🧭 **[IndoVenture Android](https://github.com/Jiiooo/Indoventure)** | Tourist destination app for Indonesia | Kotlin · Jetpack Compose |
 | 📍 **[Guide ME](https://github.com/Jiiooo/pbl_if14)** | Tour guide app for Batam destinations with Google Maps (team PBL) | Flutter · Dart |
 | 🔐 **[Password Generator](https://github.com/Jiiooo/Password-Generator)** | Bilingual strong-password generator with strength meter | Python · Streamlit |
